@@ -1,0 +1,1434 @@
+{
+  "task": "word_unscrambling",
+  "total_test_examples": 50,
+  "results": {
+    "zero_shot": {
+      "correct": 5,
+      "accuracy": 10.0,
+      "predictions": [
+        {
+          "id": "word_001",
+          "scrambled": "elppa",
+          "gold": "apple",
+          "prediction": "apple",
+          "correct": true
+        },
+        {
+          "id": "word_002",
+          "scrambled": "elbat",
+          "gold": "table",
+          "prediction": "Bee",
+          "correct": false
+        },
+        {
+          "id": "word_003",
+          "scrambled": "neerg",
+          "gold": "green",
+          "prediction": "gears",
+          "correct": false
+        },
+        {
+          "id": "word_004",
+          "scrambled": "retaw",
+          "gold": "water",
+          "prediction": "reward",
+          "correct": false
+        },
+        {
+          "id": "word_005",
+          "scrambled": "loohcs",
+          "gold": "school",
+          "prediction": "loving",
+          "correct": false
+        },
+        {
+          "id": "word_006",
+          "scrambled": "esuoh",
+          "gold": "house",
+          "prediction": "sugar",
+          "correct": false
+        },
+        {
+          "id": "word_007",
+          "scrambled": "riahc",
+          "gold": "chair",
+          "prediction": "chair",
+          "correct": true
+        },
+        {
+          "id": "word_008",
+          "scrambled": "eaplt",
+          "gold": "plate",
+          "prediction": "apple",
+          "correct": false
+        },
+        {
+          "id": "word_009",
+          "scrambled": "thgil",
+          "gold": "light",
+          "prediction": "glory",
+          "correct": false
+        },
+        {
+          "id": "word_010",
+          "scrambled": "dneirf",
+          "gold": "friend",
+          "prediction": "Dinner",
+          "correct": false
+        },
+        {
+          "id": "word_011",
+          "scrambled": "rewolf",
+          "gold": "flower",
+          "prediction": "wolf",
+          "correct": false
+        },
+        {
+          "id": "word_012",
+          "scrambled": "nedrag",
+          "gold": "garden",
+          "prediction": "dog",
+          "correct": false
+        },
+        {
+          "id": "word_013",
+          "scrambled": "wodniw",
+          "gold": "window",
+          "prediction": "window",
+          "correct": true
+        },
+        {
+          "id": "word_014",
+          "scrambled": "wodahs",
+          "gold": "shadow",
+          "prediction": "Word: Word.",
+          "correct": false
+        },
+        {
+          "id": "word_015",
+          "scrambled": "retupmoc",
+          "gold": "computer",
+          "prediction": "tunnel",
+          "correct": false
+        },
+        {
+          "id": "word_016",
+          "scrambled": "elttob",
+          "gold": "bottle",
+          "prediction": "teletubbies",
+          "correct": false
+        },
+        {
+          "id": "word_017",
+          "scrambled": "nep",
+          "gold": "pen",
+          "prediction": "Nepoleon",
+          "correct": false
+        },
+        {
+          "id": "word_018",
+          "scrambled": "hsid",
+          "gold": "dish",
+          "prediction": "horse",
+          "correct": false
+        },
+        {
+          "id": "word_019",
+          "scrambled": "riah",
+          "gold": "hair",
+          "prediction": "hair",
+          "correct": true
+        },
+        {
+          "id": "word_020",
+          "scrambled": "elbow",
+          "gold": "below",
+          "prediction": "Elbow",
+          "correct": false
+        },
+        {
+          "id": "word_021",
+          "scrambled": "nialp",
+          "gold": "plain",
+          "prediction": "Niall",
+          "correct": false
+        },
+        {
+          "id": "word_022",
+          "scrambled": "niart",
+          "gold": "train",
+          "prediction": "night",
+          "correct": false
+        },
+        {
+          "id": "word_023",
+          "scrambled": "esruoc",
+          "gold": "course",
+          "prediction": "secret",
+          "correct": false
+        },
+        {
+          "id": "word_024",
+          "scrambled": "retniw",
+          "gold": "winter",
+          "prediction": "revenge",
+          "correct": false
+        },
+        {
+          "id": "word_025",
+          "scrambled": "remmus",
+          "gold": "summer",
+          "prediction": "museum",
+          "correct": false
+        },
+        {
+          "id": "word_026",
+          "scrambled": "gnirps",
+          "gold": "spring",
+          "prediction": "garnish",
+          "correct": false
+        },
+        {
+          "id": "word_027",
+          "scrambled": "mnuuta",
+          "gold": "autumn",
+          "prediction": "museum",
+          "correct": false
+        },
+        {
+          "id": "word_028",
+          "scrambled": "nosaes",
+          "gold": "season",
+          "prediction": "nose sae",
+          "correct": false
+        },
+        {
+          "id": "word_029",
+          "scrambled": "yppah",
+          "gold": "happy",
+          "prediction": "puppy",
+          "correct": false
+        },
+        {
+          "id": "word_030",
+          "scrambled": "thgilf",
+          "gold": "flight",
+          "prediction": "Gnome",
+          "correct": false
+        },
+        {
+          "id": "word_031",
+          "scrambled": "gnikrow",
+          "gold": "working",
+          "prediction": "Ginger",
+          "correct": false
+        },
+        {
+          "id": "word_032",
+          "scrambled": "gninrael",
+          "gold": "learning",
+          "prediction": "gnome",
+          "correct": false
+        },
+        {
+          "id": "word_033",
+          "scrambled": "yrotihs",
+          "gold": "history",
+          "prediction": "Tiger",
+          "correct": false
+        },
+        {
+          "id": "word_034",
+          "scrambled": "ecneics",
+          "gold": "science",
+          "prediction": "ecstatics",
+          "correct": false
+        },
+        {
+          "id": "word_035",
+          "scrambled": "cisum",
+          "gold": "music",
+          "prediction": "cigarettes",
+          "correct": false
+        },
+        {
+          "id": "word_036",
+          "scrambled": "elcric",
+          "gold": "circle",
+          "prediction": "celebrate",
+          "correct": false
+        },
+        {
+          "id": "word_037",
+          "scrambled": "erauqs",
+          "gold": "square",
+          "prediction": "Erase",
+          "correct": false
+        },
+        {
+          "id": "word_038",
+          "scrambled": "elgnairt",
+          "gold": "triangle",
+          "prediction": "listen",
+          "correct": false
+        },
+        {
+          "id": "word_039",
+          "scrambled": "enots",
+          "gold": "stone",
+          "prediction": "note",
+          "correct": false
+        },
+        {
+          "id": "word_040",
+          "scrambled": "diarb",
+          "gold": "braid",
+          "prediction": "diamond",
+          "correct": false
+        },
+        {
+          "id": "word_041",
+          "scrambled": "eulb",
+          "gold": "blue",
+          "prediction": "elephant",
+          "correct": false
+        },
+        {
+          "id": "word_042",
+          "scrambled": "wolley",
+          "gold": "yellow",
+          "prediction": "Woolley",
+          "correct": false
+        },
+        {
+          "id": "word_043",
+          "scrambled": "knip",
+          "gold": "pink",
+          "prediction": "Knife",
+          "correct": false
+        },
+        {
+          "id": "word_044",
+          "scrambled": "elppur",
+          "gold": "purple",
+          "prediction": "Pineapple",
+          "correct": false
+        },
+        {
+          "id": "word_045",
+          "scrambled": "egnaro",
+          "gold": "orange",
+          "prediction": "Garnet",
+          "correct": false
+        },
+        {
+          "id": "word_046",
+          "scrambled": "elcnu",
+          "gold": "uncle",
+          "prediction": "elephant",
+          "correct": false
+        },
+        {
+          "id": "word_047",
+          "scrambled": "retsis",
+          "gold": "sister",
+          "prediction": "sister",
+          "correct": true
+        },
+        {
+          "id": "word_048",
+          "scrambled": "rehtom",
+          "gold": "mother",
+          "prediction": "restaurant",
+          "correct": false
+        },
+        {
+          "id": "word_049",
+          "scrambled": "rehfat",
+          "gold": "father",
+          "prediction": "redemption",
+          "correct": false
+        },
+        {
+          "id": "word_050",
+          "scrambled": "tenalp",
+          "gold": "planet",
+          "prediction": "tennis",
+          "correct": false
+        }
+      ]
+    },
+    "one_shot": {
+      "correct": 4,
+      "accuracy": 8.0,
+      "predictions": [
+        {
+          "id": "word_001",
+          "scrambled": "elppa",
+          "gold": "apple",
+          "prediction": "apple",
+          "correct": true
+        },
+        {
+          "id": "word_002",
+          "scrambled": "elbat",
+          "gold": "table",
+          "prediction": "elephant",
+          "correct": false
+        },
+        {
+          "id": "word_003",
+          "scrambled": "neerg",
+          "gold": "green",
+          "prediction": "grand",
+          "correct": false
+        },
+        {
+          "id": "word_004",
+          "scrambled": "retaw",
+          "gold": "water",
+          "prediction": "train",
+          "correct": false
+        },
+        {
+          "id": "word_005",
+          "scrambled": "loohcs",
+          "gold": "school",
+          "prediction": "look",
+          "correct": false
+        },
+        {
+          "id": "word_006",
+          "scrambled": "esuoh",
+          "gold": "house",
+          "prediction": "sun",
+          "correct": false
+        },
+        {
+          "id": "word_007",
+          "scrambled": "riahc",
+          "gold": "chair",
+          "prediction": "hair",
+          "correct": false
+        },
+        {
+          "id": "word_008",
+          "scrambled": "eaplt",
+          "gold": "plate",
+          "prediction": "apple",
+          "correct": false
+        },
+        {
+          "id": "word_009",
+          "scrambled": "thgil",
+          "gold": "light",
+          "prediction": "thige",
+          "correct": false
+        },
+        {
+          "id": "word_010",
+          "scrambled": "dneirf",
+          "gold": "friend",
+          "prediction": "night",
+          "correct": false
+        },
+        {
+          "id": "word_011",
+          "scrambled": "rewolf",
+          "gold": "flower",
+          "prediction": "wolf",
+          "correct": false
+        },
+        {
+          "id": "word_012",
+          "scrambled": "nedrag",
+          "gold": "garden",
+          "prediction": "needle",
+          "correct": false
+        },
+        {
+          "id": "word_013",
+          "scrambled": "wodniw",
+          "gold": "window",
+          "prediction": "window",
+          "correct": true
+        },
+        {
+          "id": "word_014",
+          "scrambled": "wodahs",
+          "gold": "shadow",
+          "prediction": "word",
+          "correct": false
+        },
+        {
+          "id": "word_015",
+          "scrambled": "retupmoc",
+          "gold": "computer",
+          "prediction": "timer",
+          "correct": false
+        },
+        {
+          "id": "word_016",
+          "scrambled": "elttob",
+          "gold": "bottle",
+          "prediction": "teletubbies",
+          "correct": false
+        },
+        {
+          "id": "word_017",
+          "scrambled": "nep",
+          "gold": "pen",
+          "prediction": "pen",
+          "correct": true
+        },
+        {
+          "id": "word_018",
+          "scrambled": "hsid",
+          "gold": "dish",
+          "prediction": "ship",
+          "correct": false
+        },
+        {
+          "id": "word_019",
+          "scrambled": "riah",
+          "gold": "hair",
+          "prediction": "hair",
+          "correct": true
+        },
+        {
+          "id": "word_020",
+          "scrambled": "elbow",
+          "gold": "below",
+          "prediction": "leg",
+          "correct": false
+        },
+        {
+          "id": "word_021",
+          "scrambled": "nialp",
+          "gold": "plain",
+          "prediction": "niall",
+          "correct": false
+        },
+        {
+          "id": "word_022",
+          "scrambled": "niart",
+          "gold": "train",
+          "prediction": "night",
+          "correct": false
+        },
+        {
+          "id": "word_023",
+          "scrambled": "esruoc",
+          "gold": "course",
+          "prediction": "erase",
+          "correct": false
+        },
+        {
+          "id": "word_024",
+          "scrambled": "retniw",
+          "gold": "winter",
+          "prediction": "reinwright",
+          "correct": false
+        },
+        {
+          "id": "word_025",
+          "scrambled": "remmus",
+          "gold": "summer",
+          "prediction": "mercury",
+          "correct": false
+        },
+        {
+          "id": "word_026",
+          "scrambled": "gnirps",
+          "gold": "spring",
+          "prediction": "garnish",
+          "correct": false
+        },
+        {
+          "id": "word_027",
+          "scrambled": "mnuuta",
+          "gold": "autumn",
+          "prediction": "moon",
+          "correct": false
+        },
+        {
+          "id": "word_028",
+          "scrambled": "nosaes",
+          "gold": "season",
+          "prediction": "snake",
+          "correct": false
+        },
+        {
+          "id": "word_029",
+          "scrambled": "yppah",
+          "gold": "happy",
+          "prediction": "yellow",
+          "correct": false
+        },
+        {
+          "id": "word_030",
+          "scrambled": "thgilf",
+          "gold": "flight",
+          "prediction": "thief",
+          "correct": false
+        },
+        {
+          "id": "word_031",
+          "scrambled": "gnikrow",
+          "gold": "working",
+          "prediction": "groom",
+          "correct": false
+        },
+        {
+          "id": "word_032",
+          "scrambled": "gninrael",
+          "gold": "learning",
+          "prediction": "ingenral",
+          "correct": false
+        },
+        {
+          "id": "word_033",
+          "scrambled": "yrotihs",
+          "gold": "history",
+          "prediction": "youth",
+          "correct": false
+        },
+        {
+          "id": "word_034",
+          "scrambled": "ecneics",
+          "gold": "science",
+          "prediction": "encyclopedia",
+          "correct": false
+        },
+        {
+          "id": "word_035",
+          "scrambled": "cisum",
+          "gold": "music",
+          "prediction": "cinnamon",
+          "correct": false
+        },
+        {
+          "id": "word_036",
+          "scrambled": "elcric",
+          "gold": "circle",
+          "prediction": "electric",
+          "correct": false
+        },
+        {
+          "id": "word_037",
+          "scrambled": "erauqs",
+          "gold": "square",
+          "prediction": "earths",
+          "correct": false
+        },
+        {
+          "id": "word_038",
+          "scrambled": "elgnairt",
+          "gold": "triangle",
+          "prediction": "listen",
+          "correct": false
+        },
+        {
+          "id": "word_039",
+          "scrambled": "enots",
+          "gold": "stone",
+          "prediction": "note",
+          "correct": false
+        },
+        {
+          "id": "word_040",
+          "scrambled": "diarb",
+          "gold": "braid",
+          "prediction": "diamond",
+          "correct": false
+        },
+        {
+          "id": "word_041",
+          "scrambled": "eulb",
+          "gold": "blue",
+          "prediction": "law",
+          "correct": false
+        },
+        {
+          "id": "word_042",
+          "scrambled": "wolley",
+          "gold": "yellow",
+          "prediction": "wolf",
+          "correct": false
+        },
+        {
+          "id": "word_043",
+          "scrambled": "knip",
+          "gold": "pink",
+          "prediction": "pin",
+          "correct": false
+        },
+        {
+          "id": "word_044",
+          "scrambled": "elppur",
+          "gold": "purple",
+          "prediction": "plee",
+          "correct": false
+        },
+        {
+          "id": "word_045",
+          "scrambled": "egnaro",
+          "gold": "orange",
+          "prediction": "grand",
+          "correct": false
+        },
+        {
+          "id": "word_046",
+          "scrambled": "elcnu",
+          "gold": "uncle",
+          "prediction": "elephant",
+          "correct": false
+        },
+        {
+          "id": "word_047",
+          "scrambled": "retsis",
+          "gold": "sister",
+          "prediction": "tires",
+          "correct": false
+        },
+        {
+          "id": "word_048",
+          "scrambled": "rehtom",
+          "gold": "mother",
+          "prediction": "retro",
+          "correct": false
+        },
+        {
+          "id": "word_049",
+          "scrambled": "rehfat",
+          "gold": "father",
+          "prediction": "heart",
+          "correct": false
+        },
+        {
+          "id": "word_050",
+          "scrambled": "tenalp",
+          "gold": "planet",
+          "prediction": "tennis",
+          "correct": false
+        }
+      ]
+    },
+    "five_shot": {
+      "correct": 7,
+      "accuracy": 14.000000000000002,
+      "predictions": [
+        {
+          "id": "word_001",
+          "scrambled": "elppa",
+          "gold": "apple",
+          "prediction": "apple",
+          "correct": true
+        },
+        {
+          "id": "word_002",
+          "scrambled": "elbat",
+          "gold": "table",
+          "prediction": "bat",
+          "correct": false
+        },
+        {
+          "id": "word_003",
+          "scrambled": "neerg",
+          "gold": "green",
+          "prediction": "egg",
+          "correct": false
+        },
+        {
+          "id": "word_004",
+          "scrambled": "retaw",
+          "gold": "water",
+          "prediction": "war",
+          "correct": false
+        },
+        {
+          "id": "word_005",
+          "scrambled": "loohcs",
+          "gold": "school",
+          "prediction": "hello",
+          "correct": false
+        },
+        {
+          "id": "word_006",
+          "scrambled": "esuoh",
+          "gold": "house",
+          "prediction": "soup",
+          "correct": false
+        },
+        {
+          "id": "word_007",
+          "scrambled": "riahc",
+          "gold": "chair",
+          "prediction": "chair",
+          "correct": true
+        },
+        {
+          "id": "word_008",
+          "scrambled": "eaplt",
+          "gold": "plate",
+          "prediction": "apple",
+          "correct": false
+        },
+        {
+          "id": "word_009",
+          "scrambled": "thgil",
+          "gold": "light",
+          "prediction": "glide",
+          "correct": false
+        },
+        {
+          "id": "word_010",
+          "scrambled": "dneirf",
+          "gold": "friend",
+          "prediction": "nifeer",
+          "correct": false
+        },
+        {
+          "id": "word_011",
+          "scrambled": "rewolf",
+          "gold": "flower",
+          "prediction": "wolf",
+          "correct": false
+        },
+        {
+          "id": "word_012",
+          "scrambled": "nedrag",
+          "gold": "garden",
+          "prediction": "drag",
+          "correct": false
+        },
+        {
+          "id": "word_013",
+          "scrambled": "wodniw",
+          "gold": "window",
+          "prediction": "window",
+          "correct": true
+        },
+        {
+          "id": "word_014",
+          "scrambled": "wodahs",
+          "gold": "shadow",
+          "prediction": "dust",
+          "correct": false
+        },
+        {
+          "id": "word_015",
+          "scrambled": "retupmoc",
+          "gold": "computer",
+          "prediction": "topmoc",
+          "correct": false
+        },
+        {
+          "id": "word_016",
+          "scrambled": "elttob",
+          "gold": "bottle",
+          "prediction": "toblet",
+          "correct": false
+        },
+        {
+          "id": "word_017",
+          "scrambled": "nep",
+          "gold": "pen",
+          "prediction": "pen",
+          "correct": true
+        },
+        {
+          "id": "word_018",
+          "scrambled": "hsid",
+          "gold": "dish",
+          "prediction": "ship",
+          "correct": false
+        },
+        {
+          "id": "word_019",
+          "scrambled": "riah",
+          "gold": "hair",
+          "prediction": "hair",
+          "correct": true
+        },
+        {
+          "id": "word_020",
+          "scrambled": "elbow",
+          "gold": "below",
+          "prediction": "ball",
+          "correct": false
+        },
+        {
+          "id": "word_021",
+          "scrambled": "nialp",
+          "gold": "plain",
+          "prediction": "nail",
+          "correct": false
+        },
+        {
+          "id": "word_022",
+          "scrambled": "niart",
+          "gold": "train",
+          "prediction": "art",
+          "correct": false
+        },
+        {
+          "id": "word_023",
+          "scrambled": "esruoc",
+          "gold": "course",
+          "prediction": "soup",
+          "correct": false
+        },
+        {
+          "id": "word_024",
+          "scrambled": "retniw",
+          "gold": "winter",
+          "prediction": "night",
+          "correct": false
+        },
+        {
+          "id": "word_025",
+          "scrambled": "remmus",
+          "gold": "summer",
+          "prediction": "musk",
+          "correct": false
+        },
+        {
+          "id": "word_026",
+          "scrambled": "gnirps",
+          "gold": "spring",
+          "prediction": "pine",
+          "correct": false
+        },
+        {
+          "id": "word_027",
+          "scrambled": "mnuuta",
+          "gold": "autumn",
+          "prediction": "mute",
+          "correct": false
+        },
+        {
+          "id": "word_028",
+          "scrambled": "nosaes",
+          "gold": "season",
+          "prediction": "sea",
+          "correct": false
+        },
+        {
+          "id": "word_029",
+          "scrambled": "yppah",
+          "gold": "happy",
+          "prediction": "paper",
+          "correct": false
+        },
+        {
+          "id": "word_030",
+          "scrambled": "thgilf",
+          "gold": "flight",
+          "prediction": "glide",
+          "correct": false
+        },
+        {
+          "id": "word_031",
+          "scrambled": "gnikrow",
+          "gold": "working",
+          "prediction": "groom",
+          "correct": false
+        },
+        {
+          "id": "word_032",
+          "scrambled": "gninrael",
+          "gold": "learning",
+          "prediction": "nail",
+          "correct": false
+        },
+        {
+          "id": "word_033",
+          "scrambled": "yrotihs",
+          "gold": "history",
+          "prediction": "tishti",
+          "correct": false
+        },
+        {
+          "id": "word_034",
+          "scrambled": "ecneics",
+          "gold": "science",
+          "prediction": "enceic",
+          "correct": false
+        },
+        {
+          "id": "word_035",
+          "scrambled": "cisum",
+          "gold": "music",
+          "prediction": "summit",
+          "correct": false
+        },
+        {
+          "id": "word_036",
+          "scrambled": "elcric",
+          "gold": "circle",
+          "prediction": "cricket",
+          "correct": false
+        },
+        {
+          "id": "word_037",
+          "scrambled": "erauqs",
+          "gold": "square",
+          "prediction": "surround",
+          "correct": false
+        },
+        {
+          "id": "word_038",
+          "scrambled": "elgnairt",
+          "gold": "triangle",
+          "prediction": "nail",
+          "correct": false
+        },
+        {
+          "id": "word_039",
+          "scrambled": "enots",
+          "gold": "stone",
+          "prediction": "note",
+          "correct": false
+        },
+        {
+          "id": "word_040",
+          "scrambled": "diarb",
+          "gold": "braid",
+          "prediction": "air",
+          "correct": false
+        },
+        {
+          "id": "word_041",
+          "scrambled": "eulb",
+          "gold": "blue",
+          "prediction": "law",
+          "correct": false
+        },
+        {
+          "id": "word_042",
+          "scrambled": "wolley",
+          "gold": "yellow",
+          "prediction": "wolf",
+          "correct": false
+        },
+        {
+          "id": "word_043",
+          "scrambled": "knip",
+          "gold": "pink",
+          "prediction": "pin",
+          "correct": false
+        },
+        {
+          "id": "word_044",
+          "scrambled": "elppur",
+          "gold": "purple",
+          "prediction": "purple",
+          "correct": true
+        },
+        {
+          "id": "word_045",
+          "scrambled": "egnaro",
+          "gold": "orange",
+          "prediction": "grand",
+          "correct": false
+        },
+        {
+          "id": "word_046",
+          "scrambled": "elcnu",
+          "gold": "uncle",
+          "prediction": "cloud",
+          "correct": false
+        },
+        {
+          "id": "word_047",
+          "scrambled": "retsis",
+          "gold": "sister",
+          "prediction": "sister",
+          "correct": true
+        },
+        {
+          "id": "word_048",
+          "scrambled": "rehtom",
+          "gold": "mother",
+          "prediction": "tree",
+          "correct": false
+        },
+        {
+          "id": "word_049",
+          "scrambled": "rehfat",
+          "gold": "father",
+          "prediction": "hatred",
+          "correct": false
+        },
+        {
+          "id": "word_050",
+          "scrambled": "tenalp",
+          "gold": "planet",
+          "prediction": "talent",
+          "correct": false
+        }
+      ]
+    },
+    "prompt_ablation": {
+      "correct": 2,
+      "accuracy": 4.0,
+      "predictions": [
+        {
+          "id": "word_001",
+          "scrambled": "elppa",
+          "gold": "apple",
+          "prediction": "apple",
+          "correct": true
+        },
+        {
+          "id": "word_002",
+          "scrambled": "elbat",
+          "gold": "table",
+          "prediction": "bat",
+          "correct": false
+        },
+        {
+          "id": "word_003",
+          "scrambled": "neerg",
+          "gold": "green",
+          "prediction": "egg",
+          "correct": false
+        },
+        {
+          "id": "word_004",
+          "scrambled": "retaw",
+          "gold": "water",
+          "prediction": "war",
+          "correct": false
+        },
+        {
+          "id": "word_005",
+          "scrambled": "loohcs",
+          "gold": "school",
+          "prediction": "hocus",
+          "correct": false
+        },
+        {
+          "id": "word_006",
+          "scrambled": "esuoh",
+          "gold": "house",
+          "prediction": "soup",
+          "correct": false
+        },
+        {
+          "id": "word_007",
+          "scrambled": "riahc",
+          "gold": "chair",
+          "prediction": "airch",
+          "correct": false
+        },
+        {
+          "id": "word_008",
+          "scrambled": "eaplt",
+          "gold": "plate",
+          "prediction": "apple",
+          "correct": false
+        },
+        {
+          "id": "word_009",
+          "scrambled": "thgil",
+          "gold": "light",
+          "prediction": "glide",
+          "correct": false
+        },
+        {
+          "id": "word_010",
+          "scrambled": "dneirf",
+          "gold": "friend",
+          "prediction": "nearer",
+          "correct": false
+        },
+        {
+          "id": "word_011",
+          "scrambled": "rewolf",
+          "gold": "flower",
+          "prediction": "wolf",
+          "correct": false
+        },
+        {
+          "id": "word_012",
+          "scrambled": "nedrag",
+          "gold": "garden",
+          "prediction": "drag",
+          "correct": false
+        },
+        {
+          "id": "word_013",
+          "scrambled": "wodniw",
+          "gold": "window",
+          "prediction": "day",
+          "correct": false
+        },
+        {
+          "id": "word_014",
+          "scrambled": "wodahs",
+          "gold": "shadow",
+          "prediction": "dahs",
+          "correct": false
+        },
+        {
+          "id": "word_015",
+          "scrambled": "retupmoc",
+          "gold": "computer",
+          "prediction": "topme",
+          "correct": false
+        },
+        {
+          "id": "word_016",
+          "scrambled": "elttob",
+          "gold": "bottle",
+          "prediction": "toblet",
+          "correct": false
+        },
+        {
+          "id": "word_017",
+          "scrambled": "nep",
+          "gold": "pen",
+          "prediction": "pen",
+          "correct": true
+        },
+        {
+          "id": "word_018",
+          "scrambled": "hsid",
+          "gold": "dish",
+          "prediction": "side",
+          "correct": false
+        },
+        {
+          "id": "word_019",
+          "scrambled": "riah",
+          "gold": "hair",
+          "prediction": "air",
+          "correct": false
+        },
+        {
+          "id": "word_020",
+          "scrambled": "elbow",
+          "gold": "below",
+          "prediction": "bleu",
+          "correct": false
+        },
+        {
+          "id": "word_021",
+          "scrambled": "nialp",
+          "gold": "plain",
+          "prediction": "nail",
+          "correct": false
+        },
+        {
+          "id": "word_022",
+          "scrambled": "niart",
+          "gold": "train",
+          "prediction": "art",
+          "correct": false
+        },
+        {
+          "id": "word_023",
+          "scrambled": "esruoc",
+          "gold": "course",
+          "prediction": "soup",
+          "correct": false
+        },
+        {
+          "id": "word_024",
+          "scrambled": "retniw",
+          "gold": "winter",
+          "prediction": "newtie",
+          "correct": false
+        },
+        {
+          "id": "word_025",
+          "scrambled": "remmus",
+          "gold": "summer",
+          "prediction": "morse",
+          "correct": false
+        },
+        {
+          "id": "word_026",
+          "scrambled": "gnirps",
+          "gold": "spring",
+          "prediction": "nipper",
+          "correct": false
+        },
+        {
+          "id": "word_027",
+          "scrambled": "mnuuta",
+          "gold": "autumn",
+          "prediction": "noon",
+          "correct": false
+        },
+        {
+          "id": "word_028",
+          "scrambled": "nosaes",
+          "gold": "season",
+          "prediction": "sea",
+          "correct": false
+        },
+        {
+          "id": "word_029",
+          "scrambled": "yppah",
+          "gold": "happy",
+          "prediction": "paper",
+          "correct": false
+        },
+        {
+          "id": "word_030",
+          "scrambled": "thgilf",
+          "gold": "flight",
+          "prediction": "glife",
+          "correct": false
+        },
+        {
+          "id": "word_031",
+          "scrambled": "gnikrow",
+          "gold": "working",
+          "prediction": "groom",
+          "correct": false
+        },
+        {
+          "id": "word_032",
+          "scrambled": "gninrael",
+          "gold": "learning",
+          "prediction": "nail",
+          "correct": false
+        },
+        {
+          "id": "word_033",
+          "scrambled": "yrotihs",
+          "gold": "history",
+          "prediction": "tisht",
+          "correct": false
+        },
+        {
+          "id": "word_034",
+          "scrambled": "ecneics",
+          "gold": "science",
+          "prediction": "enceic",
+          "correct": false
+        },
+        {
+          "id": "word_035",
+          "scrambled": "cisum",
+          "gold": "music",
+          "prediction": "sumite",
+          "correct": false
+        },
+        {
+          "id": "word_036",
+          "scrambled": "elcric",
+          "gold": "circle",
+          "prediction": "cricket",
+          "correct": false
+        },
+        {
+          "id": "word_037",
+          "scrambled": "erauqs",
+          "gold": "square",
+          "prediction": "usq",
+          "correct": false
+        },
+        {
+          "id": "word_038",
+          "scrambled": "elgnairt",
+          "gold": "triangle",
+          "prediction": "ntrail",
+          "correct": false
+        },
+        {
+          "id": "word_039",
+          "scrambled": "enots",
+          "gold": "stone",
+          "prediction": "nots",
+          "correct": false
+        },
+        {
+          "id": "word_040",
+          "scrambled": "diarb",
+          "gold": "braid",
+          "prediction": "ardite",
+          "correct": false
+        },
+        {
+          "id": "word_041",
+          "scrambled": "eulb",
+          "gold": "blue",
+          "prediction": "lubbe",
+          "correct": false
+        },
+        {
+          "id": "word_042",
+          "scrambled": "wolley",
+          "gold": "yellow",
+          "prediction": "wheel",
+          "correct": false
+        },
+        {
+          "id": "word_043",
+          "scrambled": "knip",
+          "gold": "pink",
+          "prediction": "pin",
+          "correct": false
+        },
+        {
+          "id": "word_044",
+          "scrambled": "elppur",
+          "gold": "purple",
+          "prediction": "purpule",
+          "correct": false
+        },
+        {
+          "id": "word_045",
+          "scrambled": "egnaro",
+          "gold": "orange",
+          "prediction": "nero",
+          "correct": false
+        },
+        {
+          "id": "word_046",
+          "scrambled": "elcnu",
+          "gold": "uncle",
+          "prediction": "cell",
+          "correct": false
+        },
+        {
+          "id": "word_047",
+          "scrambled": "retsis",
+          "gold": "sister",
+          "prediction": "site",
+          "correct": false
+        },
+        {
+          "id": "word_048",
+          "scrambled": "rehtom",
+          "gold": "mother",
+          "prediction": "tomorrow",
+          "correct": false
+        },
+        {
+          "id": "word_049",
+          "scrambled": "rehfat",
+          "gold": "father",
+          "prediction": "hatred",
+          "correct": false
+        },
+        {
+          "id": "word_050",
+          "scrambled": "tenalp",
+          "gold": "planet",
+          "prediction": "talpa",
+          "correct": false
+        }
+      ]
+    }
+  },
+  "letter_matching": {
+    "valid_predictions": 8,
+    "accuracy": 16.0
+  }
+}
