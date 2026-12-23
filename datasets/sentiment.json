@@ -1,0 +1,287 @@
+{
+  "task": "sentiment",
+  "labels": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "demonstrations": [
+    {
+      "id": "sent_demo_01",
+      "text": "The shop sells books, pens, and paper.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_demo_02",
+      "text": "The staff welcomed us warmly and we felt great.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_demo_03",
+      "text": "The internet was painfully slow and I got frustrated.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_demo_04",
+      "text": "This game is so much fun to play.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_demo_05",
+      "text": "The blender stopped working on the first day.",
+      "label": "negative"
+    }
+  ],
+  "test_items": [
+    {
+      "id": "sent_001",
+      "text": "I really enjoyed the movie we watched last night.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_002",
+      "text": "The soup was cold and tasteless.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_003",
+      "text": "The class starts at nine in the morning.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_004",
+      "text": "The food at this restaurant was delicious.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_005",
+      "text": "My laptop keeps crashing and it is very annoying.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_006",
+      "text": "She bought a notebook from the store.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_007",
+      "text": "My new phone works wonderfully.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_008",
+      "text": "I did not like the ending of the book at all.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_009",
+      "text": "The library is on the second floor.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_010",
+      "text": "The teacher explained the lesson very clearly.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_011",
+      "text": "The waiter was rude to us.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_012",
+      "text": "The train travels from Lahore to Karachi.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_013",
+      "text": "We had a lovely time at the park.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_014",
+      "text": "This chair broke after only two days.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_015",
+      "text": "He sent the file by email on Monday.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_016",
+      "text": "This backpack is comfortable and well made.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_017",
+      "text": "The room smelled bad and the sheets were dirty.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_018",
+      "text": "The box contains twelve pencils.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_019",
+      "text": "The hotel room was clean and spacious.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_020",
+      "text": "I am disappointed with the quality of this shirt.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_021",
+      "text": "Our office is closed on Sundays.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_022",
+      "text": "I am very happy with my exam result.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_023",
+      "text": "The website is confusing and hard to use.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_024",
+      "text": "The meeting will be held in room four.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_025",
+      "text": "The shop assistant was kind and patient.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_026",
+      "text": "We waited two hours and nobody helped us.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_027",
+      "text": "My cousin studies computer science.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_028",
+      "text": "This is the best cup of tea I have had all week.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_029",
+      "text": "The battery drains far too quickly.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_030",
+      "text": "The report has five sections.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_031",
+      "text": "The new update made the app much faster.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_032",
+      "text": "That was a boring and tiring lecture.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_033",
+      "text": "They walked to the market after lunch.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_034",
+      "text": "Our neighbors are friendly and always helpful.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_035",
+      "text": "The package arrived damaged and two parts were missing.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_036",
+      "text": "The phone comes with a charging cable.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_037",
+      "text": "I love the bright colors in this painting.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_038",
+      "text": "I hate how noisy this street is at night.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_039",
+      "text": "The museum opens at ten o'clock.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_040",
+      "text": "The bus ride was smooth and relaxing.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_041",
+      "text": "The video quality was terrible.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_042",
+      "text": "I wrote my name on the form.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_043",
+      "text": "The concert was fantastic from start to finish.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_044",
+      "text": "My trip was ruined by the awful service.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_045",
+      "text": "The table is made of wood.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_046",
+      "text": "These headphones have excellent sound quality.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_047",
+      "text": "These shoes hurt my feet.",
+      "label": "negative"
+    },
+    {
+      "id": "sent_048",
+      "text": "The next bus leaves at half past three.",
+      "label": "neutral"
+    },
+    {
+      "id": "sent_049",
+      "text": "The doctor made me feel calm and cared for.",
+      "label": "positive"
+    },
+    {
+      "id": "sent_050",
+      "text": "The instructions were useless and made things worse.",
+      "label": "negative"
+    }
+  ]
+}
